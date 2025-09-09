@@ -2,8 +2,8 @@ import pdfkit
 from jinja2 import Environment, FileSystemLoader
 
 # --- 1. Setup Jinja2 environment ---
-env = Environment(loader=FileSystemLoader('.'))  # Assuming template is in the same folder
-template = env.get_template('pvform.html')  # Use corrected HTML template file
+env = Environment(loader=FileSystemLoader('.'))  
+template = env.get_template('pvform.html')  
 
 # --- 2. Data for rendering ---
 data = {
